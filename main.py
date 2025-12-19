@@ -101,14 +101,3 @@ async def delete_device_alert_config(device_alert_config_id: int, db: Session = 
     return device_alert_conf
 
 
-# if __name__ == "__main__":
-#     # db = SessionLocal()
-#     # alert_config = get_alert_config_local("sfinks20152018@gmail.com", db)
-#     # print(alert_config.id, alert_config.mailing_interval)
-#     import uvicorn
-#
-#     uvicorn.run(app, host="127.0.0.1", port=8000)
-#
-#     start_flame_detection()
-#     start_gas_detection()
-
